@@ -1,0 +1,71 @@
+# 基本情報
+profile:
+  name: 山田 太郎
+  furigana: ヤマダ タロウ
+
+# プログラミング言語のレベル
+# 画像のグリッド順（左上→右へ）に埋め込まれます
+languages:
+  - name: C
+    level: レベル3
+  - name: C++
+    level: レベル3
+  - name: C#
+    level: レベル2
+  - name: Python
+    level: レベル4
+  - name: HTML
+    level: レベル4
+  - name: PHP
+    level: レベル3
+  - name: Java
+    level: レベル3
+  - name: JavaScript
+    level: レベル4
+  - name: Go
+    level: レベル2
+  - name: Ruby
+    level: レベル
+  - name: Kotlin
+    level: レベル
+  - name: Swift
+    level: レベル
+  - name: R
+    level: レベル
+  - name: Fortran
+    level: レベル
+  - name: MATLAB
+    level: レベル
+  - name: Rust
+    level: レベル
+
+# 用途・詳細（空行を含めることで行数を確保できます）
+language_usage:
+  - name: Python
+    description: Djangoを用いたWebアプリケーション開発、Pandasを用いたデータ分析
+  - name: JavaScript
+    description: React, TypeScriptを用いたフロントエンド開発
+  - name: Java
+    description: Spring Bootを用いた社内基幹システムの改修
+  - name: ""
+    description: ""
+  - name: ""
+    description: ""
+
+# その他のITスキル（サーバ、OS、DBなど）
+other_skills:
+  - name: Linux (Ubuntu)
+    level: レベル4
+    description: コマンドラインでの操作、Webサーバ(Nginx)の構築・運用
+  - name: AWS
+    level: レベル3
+    description: EC2, S3, RDSを用いたインフラ構築、CloudFormationによるIaC
+  - name: Docker
+    level: レベル3
+    description: 開発環境のコンテナ化、docker-composeによる複数コンテナ管理
+  - name: MySQL
+    level: レベル3
+    description: 基本的なCRUD操作、インデックス設計、外部キー制約の理解
+  - name: ""
+    level: ""
+    description: ""
